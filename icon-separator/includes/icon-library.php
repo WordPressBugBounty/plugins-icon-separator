@@ -63,16 +63,19 @@ if ( ! class_exists( IconLibrary::class ) ) :
 			add_action( 'add_attachment', [ $this, 'flush_media_svgs_cache' ] );
 			add_action( 'edit_attachment', [ $this, 'flush_media_svgs_cache' ] );
 			add_action( 'delete_attachment', [ $this, 'flush_media_svgs_cache' ] );
-			add_action( 'wp_update_attachment_metadata', [ $this, 'flush_media_svgs_cache' ] );
+			add_filter( 'wp_update_attachment_metadata', [ $this, 'flush_media_svgs_cache' ] );
 		}
 
 		/**
 		 * Flush the cached SVG images of the media library.
 		 *
-		 * @return void
+		 * @param mixed $data The attachment metadata passed by the filter.
+		 * @return mixed
 		 */
-		public function flush_media_svgs_cache() {
+		public function flush_media_svgs_cache( $data = null ) {
 			delete_transient( self::MEDIA_SVGS_CACHE_KEY );
+
+			return $data;
 		}
 
 

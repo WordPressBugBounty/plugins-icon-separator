@@ -4,7 +4,7 @@ Tags:              block, separator, SVG, icon, divider
 Requires PHP:      8.0
 Requires at least: 6.9
 Tested up to:      7.2
-Stable tag:        1.3.0
+Stable tag:        1.3.1
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 Donate link:       https://boldblocks.net?utm_source=wp.org&utm_campaign=readme&utm_medium=link&utm_content=Icon+Separator+Donate
@@ -81,6 +81,13 @@ Yes. The block provides responsive controls for separator width and top and bott
 2. Change the separator's settings
 
 == Changelog ==
+
+= 1.3.1 =
+*Release Date - 20 December 2026*
+
+* Fixed    - The attachment metadata filter returns the metadata.
+* Improved - The icon library accessibility and stability.
+* Updated  - The BoldBlocks SDK.
 
 = 1.3.0 =
 *Release Date - 07 December 2026*
